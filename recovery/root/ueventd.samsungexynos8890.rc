@@ -189,12 +189,6 @@
 /dev/bbd_patch            0660   system     system
 /dev/ttyBCM*              0660   system     system
 
-# Google FRP solution
-/dev/block/platform/155a0000.ufs/by-name/PERSISTENT    0660    system    system
-
-# Reactivation lock
-/dev/block/platform/155a0000.ufs/by-name/STEADY    0660    system    system
-
 # CDMA radio interface MUX
 /dev/ts0710mux*           0640   radio      radio
 /dev/ppp                  0660   radio      vpn
