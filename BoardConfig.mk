@@ -65,4 +65,4 @@ TW_EXCLUDE_PYTHON := true
 TW_NO_EXFAT_FUSE := true
 
 # Asian region languages
-TW_EXTRA_LANGUAGES := true
+TW_EXTRA_LANGUAGES := false
